@@ -8,7 +8,7 @@ For fast review, the three main public entry points are:
 
 - GitHub repository: [https://github.com/KpihX/insight](https://github.com/KpihX/insight)
 - Documentation / presentation: [https://kpihx.github.io/insight-presentation/#/README.md](https://kpihx.github.io/insight-presentation/#/README.md)
-- Live web application: [https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN](https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN)
+- Live web application: [https://insight-rose.vercel.app](https://insight-rose.vercel.app)
 
 ## 1. Problem First
 
@@ -267,7 +267,7 @@ It also gives a lightweight synthetic reading of the teacher's current state.
 
 ### Live Web Application
 
-- SapientAI web application: [https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN](https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN)
+- SapientAI web application: [https://insight-rose.vercel.app](https://insight-rose.vercel.app)
 
 For additional technical details, the documentation mirror above is the main public entry point.
 
@@ -277,7 +277,7 @@ For additional technical details, the documentation mirror above is the main pub
 
 Open the web application:
 
-- [https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN](https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN)
+- [https://insight-rose.vercel.app](https://insight-rose.vercel.app)
 
 For demo simplicity, the site is already opened on a teacher test profile:
 
@@ -524,7 +524,7 @@ For the fastest and clearest understanding of the project, we recommend this ord
 
 ### 2. Open the live application
 
-- [https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN](https://insight-6roy3g9xb-kamdem-ivanns-projects.vercel.app?_vercel_share=Uyqvz5abqLHvz3rUVbiirCec9NXIzmKN)
+- [https://insight-rose.vercel.app](https://insight-rose.vercel.app)
 
 ### 3. Send the non-time email
 
